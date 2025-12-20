@@ -6,7 +6,7 @@ int motorFrontRightPin2 = 11;
 int motorBackLeftPin1 = 10;   
 int motorBackLeftPin2 = 7;    
 int motorBackRightPin1 = 6;   
-int motorBackRightPin2 = 5;   
+int motorBackRightPin2 = 5;
 
 int buzzerPin = A0;          
 int motorSpeed = 190;         
